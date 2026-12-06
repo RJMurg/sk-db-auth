@@ -1,12 +1,8 @@
-![](https://api.murga.cloud/raster/header?title=SK-DB&subtitle=My%20SvelteKit%20Template)
+![](https://api.murga.cloud/raster/header?title=SK-DB-AUTH&subtitle=My%20SvelteKit%20Template)
 
-# SK-DB
+# SK-DB-AUTH
 
 SK is my personal template for building SvelteKit applications.
-It is the upstream parent of:
-
-- SK-DB
-- SK-DB-Auth
 
 # Stack
 

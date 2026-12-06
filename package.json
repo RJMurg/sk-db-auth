@@ -22,7 +22,8 @@
 		"db:push": "drizzle-kit push",
 		"db:generate": "drizzle-kit generate",
 		"db:migrate": "drizzle-kit migrate",
-		"db:studio": "drizzle-kit studio"
+		"db:studio": "drizzle-kit studio",
+		"auth:schema": "auth generate --config src/lib/server/auth.ts --output src/lib/server/db/auth.schema.ts --yes"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -43,6 +44,8 @@
 		"@vitejs/devtools-vite": "^0.8.3",
 		"@vitejs/devtools-vitest": "^0.8.3",
 		"@vitest/browser-playwright": "^5.1.0",
+		"auth": "^1.7.25",
+		"better-auth": "^1.7.25",
 		"cn": "^0.5.2",
 		"drizzle-kit": "^0.31.11",
 		"drizzle-orm": "^0.45.4",

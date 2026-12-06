@@ -25,9 +25,40 @@ export const variables = defineEnvVars({
 		schema: v.optional(v.pipe(v.string(), v.minLength(1))),
 		static: false
 	},
+
 	DATABASE_URL: {
 		public: false,
 		description: 'The database connection string.',
+		static: false
+	},
+
+	ORIGIN: {
+		public: false,
+		description: 'The app origin (base URL), e.g. `http://localhost:5173`.',
+		static: false
+	},
+	BETTER_AUTH_SECRET: {
+		public: false,
+		description:
+			'Secret used to sign tokens. For production use 32 characters generated with high entropy. See [Better Auth installation](https://www.better-auth.com/docs/installation).',
+		static: false
+	},
+
+	MURGID_CLIENT_ID: {
+		public: false,
+		description: 'The Client ID used for the MurgID Authentication Provider',
+		static: false
+	},
+
+	MURGID_CLIENT_SECRET: {
+		public: false,
+		description: 'The Client Secret used for the MurgID Authentication Provider',
+		static: false
+	},
+
+	MURGID_DISCOVERY_URL: {
+		public: false,
+		description: 'The OIDC Discovery URL used for the MurgID Authentication Provider',
 		static: false
 	}
 });
